@@ -4,11 +4,6 @@ This repo contains the backend code of [IWasAt](https://iwasat.events) developed
 
 Link to the frontend repo: [https://github.com/dsc-x/omg-frames](https://github.com/dsc-x/omg-frames).
 
-### Contents
-1. [Introduction]()
-2. [Folder Structure]()
-3. [Guide to Deploy]()
-
 <hr>
 
 ### Tech Stack (Backend)
