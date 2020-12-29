@@ -19,3 +19,7 @@ Link to the frontend repo: [https://github.com/dsc-x/omg-frames](https://github.
 
 **Nginx**
 For web server and reverse-proxy.
+
+**Swagger**
+- Easy to use API documentation
+
